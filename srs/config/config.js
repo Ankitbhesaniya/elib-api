@@ -10,6 +10,7 @@ const _config = {
   cloudnerycloud: process.env.CLOUD_NAME,
   cloudneryapikey: process.env.CLOUD_API_KEY,
   cloudneryapisecret: process.env.CLOUD_API_SECRET,
+  frontenddomain: process.env.FRONTEND_DOMAIN,
 };
 
 export const config = Object.freeze(_config);

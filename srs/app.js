@@ -2,9 +2,15 @@ import express from "express";
 import globalerrorhandler from "./middlewares/globalerrorhandler.js";
 import userrouter from "./user/userrouter.js";
 import bookrouter from "./book/bookRouter.js";
+import cors from "cors";
+import { config } from "./config/config.js";
 
 const app = express();
-
+app.use(
+  cors({
+    origin: config.frontenddomain,
+  })
+);
 app.use(express.json());
 
 //routes
